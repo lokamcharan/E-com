@@ -1,0 +1,181 @@
+/* Header Styles */
+.header {
+  background-color: var(--white);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+.logo-img {
+  height: 44px;
+  width: 44px;
+  object-fit: contain;
+  display: block;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 40%;
+}
+.search-bar input {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px 0 0 4px;
+  font-size: 14px;
+}
+.search-btn {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 10px 15px;
+  border-radius: 0 4px 4px 0;
+}
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.nav ul li {
+  display: flex;
+  align-items: center;
+}
+.nav ul li a, .nav ul li button {
+  padding: 8px 12px;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+.nav ul li a:hover, .nav ul li button:hover {
+  color: var(--primary-color);
+}
+.nav ul li button {
+  background: none;
+  color: inherit;
+}
+.nav ul li a,
+.nav ul li button,
+.wishlist-label,
+.cart-label {
+  font-weight: 600;
+}
+.wishlist-dropdown, .cart-dropdown {
+  position: absolute;
+  right: 0;
+  top: 2.5em;
+  background: #fff;
+  border: 1px solid #ccc;
+  z-index: 10;
+  min-width: 250px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.wishlist-dropdown-list, .cart-dropdown-list {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+}
+.wishlist-dropdown-item, .cart-dropdown-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.wishlist-dropdown-img, .cart-dropdown-img {
+  margin-right: 8px;
+  object-fit: contain;
+  width: 32px;
+  height: 32px;
+}
+.wishlist-dropdown-title, .cart-dropdown-title {
+  flex: 1;
+}
+.cart-dropdown-qty {
+  margin-left: 8px;
+}
+.wishlist-dropdown-footer, .cart-dropdown-footer {
+  text-align: center;
+  padding: 8px;
+}
+.wishlist-dropdown-link, .cart-dropdown-link {
+  color: #007bff;
+  text-decoration: underline;
+}
+@media (max-width: 992px) {
+  .header .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .logo {
+    margin-bottom: 10px;
+  }
+  .search-bar {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+}
+@media (max-width: 768px) {
+  .nav ul {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+@media (max-width: 576px) {
+  .header .container {
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 4px;
+  }
+  .logo {
+    margin-bottom: 6px;
+  }
+  .search-bar {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .logo-img {
+    height: 36px;
+    width: 36px;
+  }
+  .wishlist-dropdown, .cart-dropdown {
+    min-width: 180px;
+    left: 0;
+    right: auto;
+    top: 2.5em;
+  }
+  .wishlist-dropdown-list, .cart-dropdown-list {
+    padding: 6px;
+  }
+  .wishlist-dropdown-img, .cart-dropdown-img {
+    width: 24px;
+    height: 24px;
+  }
+  .wishlist-dropdown-title, .cart-dropdown-title {
+    font-size: 12px;
+  }
+}
+@media (max-width: 400px) {
+  .header .container {
+    padding: 0 2px;
+  }
+  .logo-img {
+    height: 28px;
+    width: 28px;
+  }
+  .search-bar input {
+    font-size: 12px;
+    padding: 7px 6px;
+  }
+  .search-btn {
+    padding: 7px 6px;
+    font-size: 12px;
+  }
+} 
